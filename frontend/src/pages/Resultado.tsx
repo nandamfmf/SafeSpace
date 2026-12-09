@@ -140,7 +140,7 @@ const Resultado = () => {
           </p>
         )}
 
-        {messages.length === 0 ? (
+        {messages.length === 0 && !isLoading ? (
           <section className="flex w-full flex-1 items-center justify-center py-12 text-center">
             <div className="max-w-md">
               <div className="mx-auto mb-6 h-16 w-16 rounded-full border-[14px] border-[#c9ff62] shadow-[0_18px_50px_rgba(201,255,98,0.35)]" aria-hidden="true" />
@@ -172,23 +172,22 @@ const Resultado = () => {
               </article>
             ))}
 
+            {isLoading && (
+              <div
+                className="flex justify-start"
+                role="status"
+                aria-label="SafeSpace is responding"
+              >
+                <div className="flex items-center gap-2 rounded-full border border-[var(--page-border)] bg-[var(--page-card)] px-5 py-4">
+                  <span className="h-2 w-2 animate-bounce rounded-full bg-[#6d5dfc]" />
+                  <span className="h-2 w-2 animate-bounce rounded-full bg-[#6d5dfc] [animation-delay:120ms]" />
+                  <span className="h-2 w-2 animate-bounce rounded-full bg-[#6d5dfc] [animation-delay:240ms]" />
+                </div>
+              </div>
+            )}
           </section>
         )}
       </div>
-
-      {isLoading && (
-        <div
-          className="pointer-events-none fixed inset-0 z-10 grid place-items-center"
-          role="status"
-          aria-label="SafeSpace is responding"
-        >
-          <div className="flex items-center gap-2 rounded-full border border-[var(--page-border)] bg-[var(--page-card)] px-5 py-4 shadow-lg">
-            <span className="h-2 w-2 animate-bounce rounded-full bg-[#6d5dfc]" />
-            <span className="h-2 w-2 animate-bounce rounded-full bg-[#6d5dfc] [animation-delay:120ms]" />
-            <span className="h-2 w-2 animate-bounce rounded-full bg-[#6d5dfc] [animation-delay:240ms]" />
-          </div>
-        </div>
-      )}
 
       <div className="fixed inset-x-0 bottom-0 z-20 border-t border-[var(--page-border)] bg-[var(--page-bg)]/95 px-4 py-4 backdrop-blur-xl sm:px-8 sm:py-5">
         <form onSubmit={handleSubmit} className="mx-auto flex w-full max-w-[960px] items-end gap-3">

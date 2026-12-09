@@ -13,7 +13,15 @@ const ProtectedRoute = () => {
   }, []);
 
   if (isAuthenticated === null) {
-    return <p>Loading...</p>;
+    return (
+      <main
+        className="grid min-h-dvh place-items-center"
+        role="status"
+        aria-live="polite"
+      >
+        Loading...
+      </main>
+    );
   }
 
   if (!isAuthenticated) {
