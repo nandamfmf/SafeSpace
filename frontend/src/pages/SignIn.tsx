@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from "react"
 import { useNavigate } from "react-router-dom";
-const API_URL = import.meta.env.VITE_API_URL;
+import { API_URL } from "../lib/api";
 
 const SignIn = () => {
     const navigate = useNavigate();
@@ -47,17 +47,17 @@ const SignIn = () => {
             <div className="absolute -left-24 -top-24 h-72 w-72 rounded-full border-[48px] border-[#171713]/[0.04]" aria-hidden="true" />
             <div className="absolute -bottom-32 -right-24 h-80 w-80 rounded-full bg-[#c9ff62]/40 blur-3xl" aria-hidden="true" />
 
-            <div className="relative mx-auto flex flex-col min-h-[calc(100vh-4rem)] items-center justify-center max-w-6xl sm:min-h-[calc(100vh-6rem)]">
-                <section className="flex flex-col justify-center gridoverflow-hidden rounded-[2rem] border border-[#171713]/10 bg-[#fffdf7] shadow-[0_24px_80px_rgba(23,23,19,0.10)] ">
+            <div className="relative mx-auto flex w-full flex-col min-h-[calc(100vh-4rem)] items-center justify-center max-w-2xl sm:min-h-[calc(100vh-6rem)]">
+                <section className="flex w-full flex-col justify-center overflow-hidden rounded-[2rem] border border-[#171713]/10 bg-[#fffdf7] shadow-[0_24px_80px_rgba(23,23,19,0.10)]">
 
                     <div className="flex min-h-[620px] flex-col justify-center px-6 py-10 sm:px-12 lg:px-16">
-                        <a href="/" className="mb-10 text-center text-[black] text-xl font-black tracking-[-0.04em]">
+                        <a href="/" className="text-center text-[black] text-xl font-black tracking-[-0.04em]">
                             Safe<span className="text-[#6d5dfc]">Space.</span>
                         </a>
 
                         <div className="mx-auto w-full max-w-[430px]">
                             <div>
-                                <h1 className="text-4xl font-black leading-tight tracking-[-0.04em] text-bold text-[black] text-center mb-4 sm:text-5xl">Sign in</h1>
+                                <h1 className="text-4xl font-black leading-tight tracking-[-0.04em] text-bold text-[black] text-center mb-12 sm:text-5xl">Welcome!</h1>
                             </div>
 
                             <form onSubmit={handleSubmit} className="mt-9 flex flex-col gap-5">

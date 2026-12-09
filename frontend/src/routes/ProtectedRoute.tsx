@@ -1,6 +1,6 @@
 import { Navigate, Outlet, useLocation } from "react-router-dom";
 import { useEffect, useState } from "react";
-const API_URL = import.meta.env.VITE_API_URL;
+import { API_URL } from "../lib/api";
 
 const ProtectedRoute = () => {
   const location = useLocation();

@@ -4,12 +4,13 @@ import Historico from '../pages/Historico';
 import Home from '../pages/Home';
 import SignUp from "../pages/SignUp";
 import SignIn from "../pages/SignIn";
+import Logout from "../pages/Logout";
 import ProtectedRoute from "./ProtectedRoute";
  
 
 const Routing = () => {
   return (
-    <div>
+    <div className="w-full">
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Home />} />
@@ -18,6 +19,7 @@ const Routing = () => {
           <Route element={<ProtectedRoute />}>
             <Route path="/resultado" element={<Resultado />} />
             <Route path="/historico" element={<Historico />} />
+            <Route path="/logout" element={<Logout />} />
           </Route>
         </Routes>
     </BrowserRouter>

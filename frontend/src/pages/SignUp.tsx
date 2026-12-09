@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from "react"
 import { useNavigate } from "react-router-dom";
+import { API_URL } from "../lib/api";
 
 const SignUp = () => {
 
@@ -29,8 +30,9 @@ const SignUp = () => {
         }
 
     try{
-        const response = await fetch ("http://localhost:5000/api/signup", {
+        const response = await fetch (`${API_URL}/api/signup`, {
             method: "POST",
+            credentials: "include",
             headers: {
                 "Content-Type": "application/json"
             },
@@ -62,11 +64,11 @@ const SignUp = () => {
       <div className="absolute -left-24 -top-24 h-72 w-72 rounded-full border-[48px] border-[#171713]/[0.04]" aria-hidden="true" />
       <div className="absolute -bottom-32 -right-24 h-80 w-80 rounded-full bg-[#c9ff62]/40 blur-3xl" aria-hidden="true" />
 
-      <div className="relative mx-auto flex min-h-[calc(100vh-4rem)] max-w-6xl items-center justify-center sm:min-h-[calc(100vh-6rem)]">
+      <div className="relative mx-auto flex min-h-[calc(100vh-4rem)] max-w-2xl items-center justify-center sm:min-h-[calc(100vh-6rem)]">
         <section className="grid w-full overflow-hidden rounded-[2rem] border bg-[#fffdf7]">
 
           <div className="flex min-h-[680px] flex-col justify-center px-6 py-10 sm:px-12 lg:px-16">
-            <a href="/" className="mb-8 text-[black] text-xl tracking-[-0.04em] text-center font-black mt-4">
+            <a href="/" className=" text-[black] text-xl tracking-[-0.04em] text-center font-black mt-4">
               Safe<span className="text-[#6d5dfc]">Space.</span>
             </a>
 

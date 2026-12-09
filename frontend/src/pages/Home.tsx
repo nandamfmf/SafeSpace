@@ -63,10 +63,7 @@ const Home = () => {
         </section>
 
         <section className="border-y border-[#171713]/15 bg-[#171713] text-[#f4f0e8]">
-          <div className="mx-auto grid max-w-[1440px] gap-12 px-6 py-20 lg:grid-cols-[0.4fr_1fr] lg:px-14 lg:py-28">
-            <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#c9ff62]">
-              Our idea
-            </p>
+          <div className="mx-auto grid flex flex-col justify-center items-center gap-12 px-6 py-20 lg:mx-auto lg:max-w-[1440px] lg:gap-12 lg:px-14 lg:py-28">
 
             <div>
               <h2 className="max-w-[900px] text-5xl font-bold leading-[0.95] tracking-[-0.04em] sm:text-6xl lg:text-7xl">
@@ -87,7 +84,7 @@ const Home = () => {
         </section>
 
         <section className="flex flex-col align-center justify-center items-center max-w-[1440px] lg:justify-between lg:mx-auto">
-          <div className="grid gap-12 lg:grid-cols-[0.4fr_1fr] mt-32 lg:gap-12">
+          <div className="grid gap-12 lg:grid-cols-[0.4fr_1fr] my-52 lg:gap-12">
             <div className="flex flex-col items-center justify-center gap-6">
               <h2 className="text-center text-5xl font-bold leading-[0.95] tracking-[-0.04em] sm:text-6xl">
                 Specialists that support your emotional journey
@@ -136,14 +133,12 @@ const Home = () => {
           </div>
         </section>
 
-        <section className="mx-auto max-w-[1440px] my-44 px-6 pb-20 lg:px-14 lg:pb-28">
+        <section className="mx-auto max-w-[1440px] my-18 px-6 pb-20 lg:px-14 lg:pb-28">
           <div className="relative min-h-[420px] overflow-hidden rounded-[2rem] bg-[#6d5dfc] px-8 py-12 sm:px-12 lg:px-16 lg:py-16">
-            <div className="absolute right-[-80px] top-[-110px] h-[300px] w-[300px] rounded-full border-[50px] border-[#171713]/10" />
+           
 
             <div className="relative z-10 flex min-h-[320px] flex-col justify-between">
-              <p className="text-sm font-semibold uppercase tracking-[0.18em]">
-                Community feedback
-              </p>
+
 
               <div>
                 <h2 className="max-w-[800px] text-5xl font-bold leading-[0.95] tracking-[-0.04em] sm:text-6xl">
@@ -169,7 +164,7 @@ const Home = () => {
               Contact
             </h2>
 
-            <p className="mt-6 max-w-[560px] text-lg leading-8 text-[#4f4f46]">
+            <p className="mt-6 max-w-[560px] text-lg leading-8 text-[var(--text)]">
               If you have questions, suggestions or feedback, we would be
               glad to hear from you.
             </p>

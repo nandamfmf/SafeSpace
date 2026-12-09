@@ -2,7 +2,7 @@ import Routing from "./routes/Routing";
 
 function App() {
   return (
-    <div className="flex min-h-screen justify-center itens-center font-bold">
+    <div className="flex min-h-screen w-full items-center font-bold">
       <Routing />
     </div>
   );

@@ -1,6 +1,10 @@
-@import 'tailwindcss';
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import 'tailwindcss';
 @import './style/theme.css';
+
+@theme {
+    --font-tanker: 'Tanker', sans-serif;
+}
 
 body {
   min-height: 100vh;
@@ -83,4 +87,3 @@ body {
 .response-panel a {
   text-decoration: underline;
 }
-
