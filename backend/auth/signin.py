@@ -1,3 +1,5 @@
+import uuid
+
 from flask import Blueprint, jsonify, request, session
 from werkzeug.security import check_password_hash
 from auth.validators import is_valid_email, is_valid_password
@@ -32,6 +34,8 @@ def signin():
     session.clear()
     session.permanent = True
     session["user_id"] = user.id
+
+    session["conversation_session_id"] = str(uuid.uuid4())
 
     return jsonify({
         "message": "User signed in successfully",
