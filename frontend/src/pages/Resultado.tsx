@@ -132,7 +132,11 @@ const Resultado = () => {
         </div>
       </header>
 
-      <div className="mx-auto flex min-h-dvh w-full max-w-[960px] flex-col items-center justify-center pb-36 pt-24 sm:pb-40 sm:pt-28">
+      <div
+        className={`mx-auto flex min-h-dvh w-full max-w-[960px] flex-col items-center justify-center ${
+          isLoading ? "pb-24 pt-16 sm:pb-40 sm:pt-28" : "pb-36 pt-24 sm:pb-40 sm:pt-28"
+        }`}
+      >
 
         {error && (
           <p role="alert" className="mb-5 rounded-xl border border-[#b42318]/15 bg-[#fff1ee] px-4 py-3 text-sm font-semibold text-[#a33a2f]">
@@ -174,7 +178,11 @@ const Resultado = () => {
 
             {isLoading && (
               <div
-                className="flex justify-start"
+                className={
+                  messages.length === 0
+                    ? "pointer-events-none fixed inset-x-0 top-16 bottom-24 z-10 grid place-items-center sm:static sm:flex sm:justify-center"
+                    : "flex justify-center"
+                }
                 role="status"
                 aria-label="SafeSpace is responding"
               >

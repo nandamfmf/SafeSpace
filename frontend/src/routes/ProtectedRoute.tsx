@@ -15,7 +15,7 @@ const ProtectedRoute = () => {
   if (isAuthenticated === null) {
     return (
       <main
-        className="grid min-h-dvh place-items-center"
+        className="fixed inset-x-0 top-0 z-50 flex h-[100dvh] items-center justify-center px-4"
         role="status"
         aria-live="polite"
       >
