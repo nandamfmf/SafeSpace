@@ -56,6 +56,13 @@ if not database_url:
     raise RuntimeError("DATABASE_URL must be configured in the .env file")
 
 app.config["SQLALCHEMY_DATABASE_URI"] = normalize_database_url(database_url)
+app.config["SQLALCHEMY_ENGINE_OPTIONS"] = {
+    "pool_pre_ping": True,
+    "pool_recycle": 300,
+    "pool_size": 1,
+    "max_overflow": 0,
+    "connect_args": {"prepare_threshold": None},
+}
 db.init_app(app)
 app.config["SESSION_TYPE"] = "sqlalchemy"
 app.config["SESSION_SQLALCHEMY"] = db
