@@ -13,18 +13,7 @@ const ProtectedRoute = () => {
       .catch(() => setIsAuthenticated(false));
   }, []);
 
-  if (isAuthenticated === null) {
-    return createPortal(
-      <main
-        className="fixed inset-x-0 top-0 z-50 flex h-dvh items-center justify-center px-4 text-center"
-        role="status"
-        aria-live="polite"
-      >
-        Loading...
-      </main>,
-      document.body,
-    );
-  }
+
 
   if (!isAuthenticated) {
     return <Navigate to="/signin" replace state={{ from: location }} />;
