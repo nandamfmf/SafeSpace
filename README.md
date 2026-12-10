@@ -4,6 +4,8 @@ A web chatbot for support mental health and organizing your thoughts, with user 
 
 <img width="1836" height="948" alt="image" src="https://github.com/user-attachments/assets/12486802-db0a-45d3-8263-4a823b93b04f" />
 
+>
+
 <img width="1600" height="830" alt="image" src="https://github.com/user-attachments/assets/cc3c2c7a-94f7-429f-adf3-3a9557aa9835" />
 
 
