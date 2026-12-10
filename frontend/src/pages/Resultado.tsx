@@ -180,7 +180,7 @@ const Resultado = () => {
               <div
                 className={
                   messages.length === 0
-                    ? "pointer-events-none fixed inset-x-0 top-16 bottom-24 z-10 grid place-items-center sm:static sm:flex sm:justify-center"
+                    ? "pointer-events-none fixed inset-0 z-10 grid place-items-center sm:static sm:flex sm:justify-center"
                     : "flex justify-center"
                 }
                 role="status"
