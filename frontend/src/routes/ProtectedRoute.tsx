@@ -16,7 +16,7 @@ const ProtectedRoute = () => {
   if (isAuthenticated === null) {
     return createPortal(
       <main
-        className="fixed inset-0 z-50 grid min-h-[100vh] place-items-center px-4 [height:100dvh]"
+        className="fixed inset-x-0 top-0 z-50 grid h-dvh place-items-center px-4"
         role="status"
         aria-live="polite"
       >
