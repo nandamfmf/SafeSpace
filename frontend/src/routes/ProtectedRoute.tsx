@@ -1,6 +1,5 @@
 import { Navigate, Outlet, useLocation } from "react-router-dom";
 import { useEffect, useState } from "react";
-import { createPortal } from "react-dom";
 import { API_URL } from "../lib/api";
 
 const ProtectedRoute = () => {
@@ -13,18 +12,8 @@ const ProtectedRoute = () => {
       .catch(() => setIsAuthenticated(false));
   }, []);
 
-
   if (isAuthenticated === null) {
-    return createPortal(
-      <main
-        className="fixed inset-0 z-50 flex flex-col items-center justify-center px-4"
-        role="status"
-        aria-live="polite"
-      >
-        <div className="w-full text-center">Loading...</div>
-      </main>,
-      document.body,
-    );
+    return null;
   }
 
   if (!isAuthenticated) {
